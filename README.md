@@ -1,6 +1,6 @@
 # How stable are model comparisons across consecutive recommender deployments?
 
-Code, decision rules and printed results for the paper **"Significant Today, Reversed Tomorrow: How Stable Are Model Comparisons Across Consecutive Recommender Deployments?"** by Hiwa Hassanzadeh and Sadoon Azizi.
+Code, decision rules and printed results for the paper **"Temporal Stability of Statistically Significant Model Comparisons in Recommender Systems: An Empirical Study"** by Hiwa Hassanzadeh and Sadoon Azizi.
 
 A rating-prediction pipeline is rebuilt at three consecutive deployments on each of five datasets. The deployed ensemble (AC) is compared with five alternatives, and we count how often a statistically significant difference keeps its sign at the next deployment.
 
