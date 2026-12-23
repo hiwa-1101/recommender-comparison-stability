@@ -1,0 +1,155 @@
+$ python c_twoway.py --processed processed --results results
+[11:15:53]    VG: done (12s)
+[11:16:50]    Toys: done (57s)
+[11:17:09]    CDs: done (19s)
+[11:18:13]    Movies: done (64s)
+[11:18:40]    Google: done (27s)
+[11:18:40] Table A.  est, user interval, two-way interval; * = interval excludes 0
+
+LAST - AC on all
+  VG     -2: +0.0195  user [+0.0182, +0.0209]*  two-way [+0.0140, +0.0253]*  cluster [+0.0143, +0.0247]*
+  VG     -1: -0.0108  user [-0.0113, -0.0104]*  two-way [-0.0138, -0.0082]*  cluster [-0.0134, -0.0082]*
+  VG     +0: +0.0210  user [+0.0189, +0.0232]*  two-way [+0.0118, +0.0308]*  cluster [+0.0115, +0.0306]*
+  Toys   -2: +0.0152  user [+0.0141, +0.0162]*  two-way [+0.0112, +0.0189]*  cluster [+0.0115, +0.0189]*
+  Toys   -1: -0.0058  user [-0.0060, -0.0055]*  two-way [-0.0065, -0.0050]*  cluster [-0.0065, -0.0051]*
+  Toys   +0: -0.0231  user [-0.0238, -0.0225]*  two-way [-0.0249, -0.0213]*  cluster [-0.0248, -0.0214]*
+  CDs    -2: -0.0014  user [-0.0016, -0.0012]*  two-way [-0.0017, -0.0010]*  cluster [-0.0016, -0.0011]*
+  CDs    -1: +0.0012  user [+0.0008, +0.0015]*  two-way [+0.0005, +0.0017]*  cluster [+0.0007, +0.0016]*
+  CDs    +0: -0.0001  user [-0.0003, +0.0000]   two-way [-0.0003, +0.0001]   cluster [-0.0003, +0.0000]
+  Movies +0: +0.0229  user [+0.0219, +0.0238]*  two-way [+0.0188, +0.0269]*  cluster [+0.0190, +0.0269]*
+  Movies +1: +0.0127  user [+0.0123, +0.0131]*  two-way [+0.0111, +0.0143]*  cluster [+0.0112, +0.0143]*
+  Movies +2: +0.0059  user [+0.0046, +0.0071]*  two-way [-0.0074, +0.0166]   cluster [-0.0060, +0.0177]
+  Google +0: +0.0010  user [+0.0009, +0.0012]*  two-way [+0.0008, +0.0013]*  cluster [+0.0008, +0.0012]*
+  Google +1: +0.0051  user [+0.0048, +0.0054]*  two-way [+0.0043, +0.0059]*  cluster [+0.0043, +0.0058]*
+  Google +2: +0.0056  user [+0.0051, +0.0061]*  two-way [+0.0041, +0.0070]*  cluster [+0.0042, +0.0070]*
+
+MEAN - AC on all
+  VG     -2: +0.0010  user [+0.0008, +0.0013]*  two-way [+0.0004, +0.0018]*  cluster [+0.0004, +0.0017]*
+  VG     -1: +0.0010  user [+0.0008, +0.0013]*  two-way [+0.0006, +0.0015]*  cluster [+0.0007, +0.0014]*
+  VG     +0: -0.0010  user [-0.0014, -0.0006]*  two-way [-0.0026, +0.0006]   cluster [-0.0026, +0.0006]
+  Toys   -2: -0.0017  user [-0.0020, -0.0014]*  two-way [-0.0026, -0.0008]*  cluster [-0.0025, -0.0008]*
+  Toys   -1: -0.0058  user [-0.0061, -0.0055]*  two-way [-0.0066, -0.0050]*  cluster [-0.0065, -0.0051]*
+  Toys   +0: -0.0134  user [-0.0138, -0.0130]*  two-way [-0.0143, -0.0125]*  cluster [-0.0142, -0.0126]*
+  CDs    -2: -0.0008  user [-0.0014, -0.0003]*  two-way [-0.0019, +0.0004]   cluster [-0.0017, +0.0001]
+  CDs    -1: +0.0034  user [+0.0028, +0.0039]*  two-way [+0.0024, +0.0043]*  cluster [+0.0026, +0.0042]*
+  CDs    +0: +0.0034  user [+0.0029, +0.0038]*  two-way [+0.0024, +0.0043]*  cluster [+0.0026, +0.0041]*
+  Movies +0: -0.0002  user [-0.0004, -0.0001]*  two-way [-0.0005, +0.0001]   cluster [-0.0005, +0.0000]
+  Movies +1: +0.0014  user [+0.0012, +0.0016]*  two-way [+0.0010, +0.0017]*  cluster [+0.0011, +0.0017]*
+  Movies +2: -0.0023  user [-0.0026, -0.0021]*  two-way [-0.0044, -0.0006]*  cluster [-0.0042, -0.0005]*
+  Google +0: +0.0013  user [+0.0011, +0.0014]*  two-way [+0.0009, +0.0016]*  cluster [+0.0010, +0.0015]*
+  Google +1: -0.0007  user [-0.0008, -0.0006]*  two-way [-0.0009, -0.0005]*  cluster [-0.0008, -0.0006]*
+  Google +2: +0.0008  user [+0.0006, +0.0009]*  two-way [+0.0005, +0.0011]*  cluster [+0.0005, +0.0011]*
+
+AC+P - AC on all
+  VG     -2: -0.0011  user [-0.0015, -0.0008]*  two-way [-0.0025, +0.0003]   cluster [-0.0024, +0.0002]
+  VG     -1: -0.0053  user [-0.0055, -0.0051]*  two-way [-0.0067, -0.0040]*  cluster [-0.0065, -0.0041]*
+  VG     +0: +0.0004  user [+0.0003, +0.0005]*  two-way [+0.0001, +0.0007]*  cluster [+0.0001, +0.0007]*
+  Toys   -2: -0.0017  user [-0.0020, -0.0014]*  two-way [-0.0028, -0.0007]*  cluster [-0.0027, -0.0008]*
+  Toys   -1: -0.0070  user [-0.0073, -0.0067]*  two-way [-0.0080, -0.0060]*  cluster [-0.0079, -0.0061]*
+  Toys   +0: -0.0187  user [-0.0192, -0.0182]*  two-way [-0.0200, -0.0174]*  cluster [-0.0200, -0.0175]*
+  CDs    -2: -0.0008  user [-0.0013, -0.0004]*  two-way [-0.0017, +0.0001]   cluster [-0.0015, -0.0001]*
+  CDs    -1: +0.0030  user [+0.0025, +0.0035]*  two-way [+0.0022, +0.0038]*  cluster [+0.0024, +0.0036]*
+  CDs    +0: +0.0012  user [+0.0009, +0.0014]*  two-way [+0.0007, +0.0016]*  cluster [+0.0008, +0.0015]*
+  Movies +0: -0.0016  user [-0.0018, -0.0015]*  two-way [-0.0023, -0.0010]*  cluster [-0.0022, -0.0010]*
+  Movies +1: +0.0089  user [+0.0086, +0.0092]*  two-way [+0.0077, +0.0101]*  cluster [+0.0078, +0.0100]*
+  Movies +2: +0.0017  user [+0.0015, +0.0019]*  two-way [-0.0002, +0.0040]   cluster [-0.0004, +0.0038]
+  Google +0: +0.0015  user [+0.0013, +0.0017]*  two-way [+0.0011, +0.0018]*  cluster [+0.0012, +0.0018]*
+  Google +1: -0.0006  user [-0.0007, -0.0005]*  two-way [-0.0008, -0.0004]*  cluster [-0.0008, -0.0005]*
+  Google +2: +0.0004  user [+0.0003, +0.0005]*  two-way [+0.0000, +0.0007]*  cluster [+0.0001, +0.0007]*
+
+[11:18:40] Table B.  reversals (15 targets, 5 datasets, 10 neighbour pairs per row)
+interval comparison   rule  significant  better  worse  datasets_reversed                which  neighbour_reversals  first_significant  not_repeated
+    user  AC+P - AC    sig           15       8      7                  4 VG CDs Movies Google                    5                 10             5
+ two-way  AC+P - AC    sig           12       6      6                  3     VG Movies Google                    4                  8             5
+ cluster  AC+P - AC    sig           13       7      6                  4 VG CDs Movies Google                    5                  9             6
+    user  LAST - AC    sig           14       4     10                  3          VG Toys CDs                    4                 10             5
+ two-way  LAST - AC    sig           13       4      9                  3          VG Toys CDs                    4                 10             6
+ cluster  LAST - AC    sig           13       4      9                  3          VG Toys CDs                    4                 10             6
+    user  MEAN - AC    sig           15       8      7                  4 VG CDs Movies Google                    6                 10             6
+ two-way  MEAN - AC    sig           12       5      7                  2        Movies Google                    3                  8             4
+ cluster  MEAN - AC    sig           12       5      7                  2        Movies Google                    3                  8             4
+    user  AC+P - AC strict            8       4      4                  1                  CDs                    1                  6             4
+ two-way  AC+P - AC strict            7       3      4                  0                    -                    0                  5             3
+ cluster  AC+P - AC strict            7       3      4                  0                    -                    0                  5             3
+    user  LAST - AC strict           13       4      9                  3          VG Toys CDs                    4                  9             5
+ two-way  LAST - AC strict           12       4      8                  3          VG Toys CDs                    4                  9             6
+ cluster  LAST - AC strict           12       4      8                  3          VG Toys CDs                    4                  9             6
+    user  MEAN - AC strict            5       3      2                  0                    -                    0                  2             0
+ two-way  MEAN - AC strict            4       2      2                  0                    -                    0                  2             0
+ cluster  MEAN - AC strict            4       2      2                  0                    -                    0                  2             0
+[11:18:40] three comparisons together (of 45 results, 15 cells and 30 neighbour pairs)
+                 significant  datasets_reversed  neighbour_reversals  first_significant  not_repeated
+rule   interval
+sig    user               44                 11                   15                 30            16
+strict user               26                  4                    5                 17             9
+sig    two-way            37                  8                   11                 26            15
+strict two-way            23                  3                    4                 16             9
+sig    cluster            38                  9                   12                 27            16
+strict cluster            23                  3                    4                 16             9
+
+[11:18:40] Table C.  variation between targets against the standard error
+interval comparison  sd_between_targets  se_bootstrap    ratio
+    user  LAST - AC             0.01243       0.00044 28.40104
+    user  MEAN - AC             0.00308       0.00017 18.29575
+    user  AC+P - AC             0.00487       0.00015 32.50547
+ two-way  LAST - AC             0.01243       0.00234  5.31830
+ two-way  MEAN - AC             0.00308       0.00047  6.53458
+ two-way  AC+P - AC             0.00487       0.00052  9.30650
+ cluster  LAST - AC             0.01243       0.00230  5.41559
+ cluster  MEAN - AC             0.00308       0.00043  7.13913
+ cluster  AC+P - AC             0.00487       0.00049  9.92458
+
+[11:18:40] Table D.  users, items and standard errors
+dataset  target comparison      n  users  items  top_item_share  se_user  se_item  se_both  widening
+     VG      -2  LAST - AC 268856 229767  23861         0.01035  0.00064  0.00265  0.00265   4.29341
+     VG      -2  MEAN - AC 268856 229767  23861         0.01035  0.00014  0.00031  0.00032   2.59743
+     VG      -2  AC+P - AC 268856 229767  23861         0.01035  0.00017  0.00066  0.00066   4.07033
+     VG      -1  LAST - AC 268040 234457  25795         0.01408  0.00023  0.00131  0.00132   6.29834
+     VG      -1  MEAN - AC 268040 234457  25795         0.01408  0.00012  0.00016  0.00016   2.08742
+     VG      -1  AC+P - AC 268040 234457  25795         0.01408  0.00011  0.00063  0.00063   6.51462
+     VG       0  LAST - AC 271698 234546  28131         0.01607  0.00108  0.00486  0.00487   4.47905
+     VG       0  MEAN - AC 271698 234546  28131         0.01607  0.00019  0.00082  0.00082   4.31379
+     VG       0  AC+P - AC 271698 234546  28131         0.01607  0.00004  0.00016  0.00016   4.45349
+   Toys      -2  LAST - AC 934888 753515 152214         0.00261  0.00052  0.00189  0.00190   3.69531
+   Toys      -2  MEAN - AC 934888 753515 152214         0.00261  0.00016  0.00044  0.00044   2.85350
+   Toys      -2  AC+P - AC 934888 753515 152214         0.00261  0.00015  0.00050  0.00050   3.40927
+   Toys      -1  LAST - AC 940152 756829 171922         0.00161  0.00014  0.00035  0.00035   2.93957
+   Toys      -1  MEAN - AC 940152 756829 171922         0.00161  0.00016  0.00036  0.00036   2.70743
+   Toys      -1  AC+P - AC 940152 756829 171922         0.00161  0.00016  0.00046  0.00046   3.20088
+   Toys       0  LAST - AC 944228 752042 185349         0.00170  0.00032  0.00086  0.00087   2.96572
+   Toys       0  MEAN - AC 944228 752042 185349         0.00170  0.00018  0.00041  0.00042   2.45439
+   Toys       0  AC+P - AC 944228 752042 185349         0.00170  0.00025  0.00063  0.00064   2.72623
+    CDs      -2  LAST - AC 275331 164666 109046         0.00730  0.00010  0.00013  0.00014   1.96071
+    CDs      -2  MEAN - AC 275331 164666 109046         0.00730  0.00030  0.00040  0.00044   2.01633
+    CDs      -2  AC+P - AC 275331 164666 109046         0.00730  0.00025  0.00033  0.00036   1.87527
+    CDs      -1  LAST - AC 276970 165138 111284         0.00345  0.00019  0.00022  0.00025   1.63743
+    CDs      -1  MEAN - AC 276970 165138 111284         0.00345  0.00030  0.00034  0.00039   1.68606
+    CDs      -1  AC+P - AC 276970 165138 111284         0.00345  0.00025  0.00028  0.00032   1.63530
+    CDs       0  LAST - AC 276487 164879 113592         0.00293  0.00008  0.00006  0.00008   1.40901
+    CDs       0  MEAN - AC 276487 164879 113592         0.00293  0.00026  0.00033  0.00037   1.98253
+    CDs       0  AC+P - AC 276487 164879 113592         0.00293  0.00012  0.00016  0.00017   1.94163
+ Movies       0  LAST - AC 942514 576481 171322         0.00552  0.00049  0.00198  0.00201   4.22530
+ Movies       0  MEAN - AC 942514 576481 171322         0.00552  0.00008  0.00011  0.00013   1.89808
+ Movies       0  AC+P - AC 942514 576481 171322         0.00552  0.00008  0.00030  0.00031   4.09917
+ Movies       1  LAST - AC 968171 635574 169127         0.00547  0.00019  0.00078  0.00079   4.27158
+ Movies       1  MEAN - AC 968171 635574 169127         0.00547  0.00009  0.00014  0.00016   1.93496
+ Movies       1  AC+P - AC 968171 635574 169127         0.00547  0.00014  0.00058  0.00058   4.28345
+ Movies       2  LAST - AC 991884 638165 185571         0.02078  0.00059  0.00604  0.00605   9.87472
+ Movies       2  MEAN - AC 991884 638165 185571         0.02078  0.00013  0.00095  0.00095   7.29403
+ Movies       2  AC+P - AC 991884 638165 185571         0.02078  0.00011  0.00106  0.00106   9.79131
+ Google       0  LAST - AC 459531 230738  38785         0.00178  0.00006  0.00011  0.00011   2.06437
+ Google       0  MEAN - AC 459531 230738  38785         0.00178  0.00009  0.00013  0.00014   1.87292
+ Google       0  AC+P - AC 459531 230738  38785         0.00178  0.00009  0.00014  0.00015   2.02216
+ Google       1  LAST - AC 458215 222400  38868         0.00122  0.00016  0.00036  0.00038   2.61039
+ Google       1  MEAN - AC 458215 222400  38868         0.00122  0.00005  0.00006  0.00007   1.72533
+ Google       1  AC+P - AC 458215 222400  38868         0.00122  0.00004  0.00008  0.00008   2.48310
+ Google       2  LAST - AC 467761 250296  41361         0.00734  0.00026  0.00072  0.00074   2.86414
+ Google       2  MEAN - AC 467761 250296  41361         0.00734  0.00007  0.00015  0.00015   2.45396
+ Google       2  AC+P - AC 467761 250296  41361         0.00734  0.00005  0.00015  0.00015   3.15750
+
+[11:18:40] LAST - AC reverses in 3 datasets under the two-way interval (VG Toys CDs): HOLDS
+[11:18:40] TWOWAY OK - saved to results\c
+$
+
+
+

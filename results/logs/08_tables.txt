@@ -1,0 +1,122 @@
+$ python c_tables.py --processed processed --results results
+[10:35:10] === VG: missing intervals ===
+[10:35:26]    VG target -2: SC on 16,501 of 265,450 rows | AC - SC on N -0.1794
+[10:35:41]    VG target -1: SC on 12,498 of 268,856 rows | AC - SC on N -0.3108
+[10:35:55]    VG target +0: SC on 9,044 of 268,040 rows | AC - SC on N -0.2882
+[10:35:55] === Toys: missing intervals ===
+[10:37:41]    Toys target -2: SC on 69,959 of 935,401 rows | AC - SC on N -0.1722
+[10:39:16]    Toys target -1: SC on 68,177 of 934,888 rows | AC - SC on N -0.2404
+[10:40:58]    Toys target +0: SC on 61,599 of 940,152 rows | AC - SC on N -0.4024
+[10:40:58] === CDs: missing intervals ===
+[10:41:10]    CDs target -2: SC on 41,572 of 274,059 rows | AC - SC on N +0.0023
+[10:41:21]    CDs target -1: SC on 40,626 of 275,331 rows | AC - SC on N -0.0014
+[10:41:32]    CDs target +0: SC on 42,741 of 276,970 rows | AC - SC on N -0.0057
+[10:41:32] Table 1.  est [95% interval] per target; * = interval excludes 0
+
+AC - SC on N
+  VG     -2: -0.1794 [-0.1846, -0.1744]*  -1: -0.3108 [-0.3164, -0.3052]*  +0: -0.2882 [-0.2950, -0.2809]*
+  Toys   -2: -0.1722 [-0.1752, -0.1692]*  -1: -0.2404 [-0.2436, -0.2375]*  +0: -0.4024 [-0.4065, -0.3981]*
+  CDs    -2: +0.0023 [+0.0017, +0.0029]*  -1: -0.0014 [-0.0019, -0.0010]*  +0: -0.0057 [-0.0066, -0.0049]*
+  Movies +0: +0.0013 [+0.0004, +0.0023]*  +1: -0.0535 [-0.0547, -0.0521]*  +2: -0.0287 [-0.0302, -0.0273]*
+  Google +0: -0.0165 [-0.0177, -0.0152]*  +1: +0.0044 [+0.0023, +0.0066]*  +2: -0.0101 [-0.0114, -0.0090]*
+
+AC+P - AC on all
+  VG     -2: -0.0011 [-0.0015, -0.0008]*  -1: -0.0053 [-0.0055, -0.0051]*  +0: +0.0004 [+0.0003, +0.0005]*
+  Toys   -2: -0.0017 [-0.0020, -0.0014]*  -1: -0.0070 [-0.0073, -0.0067]*  +0: -0.0187 [-0.0192, -0.0182]*
+  CDs    -2: -0.0008 [-0.0013, -0.0004]*  -1: +0.0030 [+0.0025, +0.0035]*  +0: +0.0012 [+0.0009, +0.0014]*
+  Movies +0: -0.0016 [-0.0018, -0.0015]*  +1: +0.0089 [+0.0086, +0.0092]*  +2: +0.0017 [+0.0015, +0.0019]*
+  Google +0: +0.0015 [+0.0013, +0.0017]*  +1: -0.0006 [-0.0007, -0.0005]*  +2: +0.0004 [+0.0003, +0.0005]*
+
+LAST - AC on all
+  VG     -2: +0.0195 [+0.0182, +0.0209]*  -1: -0.0108 [-0.0113, -0.0104]*  +0: +0.0210 [+0.0189, +0.0232]*
+  Toys   -2: +0.0152 [+0.0141, +0.0162]*  -1: -0.0058 [-0.0060, -0.0055]*  +0: -0.0231 [-0.0238, -0.0225]*
+  CDs    -2: -0.0014 [-0.0016, -0.0012]*  -1: +0.0012 [+0.0008, +0.0015]*  +0: -0.0001 [-0.0003, +0.0000]
+  Movies +0: +0.0229 [+0.0219, +0.0238]*  +1: +0.0127 [+0.0123, +0.0131]*  +2: +0.0059 [+0.0046, +0.0071]*
+  Google +0: +0.0010 [+0.0009, +0.0012]*  +1: +0.0051 [+0.0048, +0.0054]*  +2: +0.0056 [+0.0051, +0.0061]*
+
+MEAN - AC on all
+  VG     -2: +0.0010 [+0.0008, +0.0013]*  -1: +0.0010 [+0.0008, +0.0013]*  +0: -0.0010 [-0.0014, -0.0006]*
+  Toys   -2: -0.0017 [-0.0020, -0.0014]*  -1: -0.0058 [-0.0061, -0.0055]*  +0: -0.0134 [-0.0138, -0.0130]*
+  CDs    -2: -0.0008 [-0.0014, -0.0003]*  -1: +0.0034 [+0.0028, +0.0039]*  +0: +0.0034 [+0.0029, +0.0038]*
+  Movies +0: -0.0002 [-0.0004, -0.0001]*  +1: +0.0014 [+0.0012, +0.0016]*  +2: -0.0023 [-0.0026, -0.0021]*
+  Google +0: +0.0013 [+0.0011, +0.0014]*  +1: -0.0007 [-0.0008, -0.0006]*  +2: +0.0008 [+0.0006, +0.0009]*
+
+AC3 - AC on all
+  VG     -2: +0.0005 [-0.0004, +0.0012]   -1: -0.0062 [-0.0065, -0.0058]*  +0: +0.0156 [+0.0141, +0.0170]*
+  Toys   -2: +0.0181 [+0.0173, +0.0188]*  -1: +0.0100 [+0.0096, +0.0103]*  +0: +0.0101 [+0.0099, +0.0103]*
+  CDs    -2: -0.0013 [-0.0017, -0.0011]*  -1: +0.0005 [+0.0002, +0.0009]*  +0: +0.0011 [+0.0006, +0.0015]*
+  Movies +0: +0.0021 [+0.0015, +0.0028]*  +1: +0.0055 [+0.0053, +0.0058]*  +2: +0.0141 [+0.0134, +0.0148]*
+  Google +0: -0.0007 [-0.0008, -0.0006]*  +1: -0.0033 [-0.0037, -0.0029]*  +2: -0.0002 [-0.0004, -0.0000]*
+
+[10:41:32] Table 2.  reversals (15 targets, 5 datasets, 10 neighbour pairs per row)
+comparison group  main   rule  significant  better  worse  datasets_reversed                which  neighbour_reversals  first_significant  not_repeated
+ AC+P - AC   all  True    sig           15       8      7                  4 VG CDs Movies Google                    5                 10             5
+ LAST - AC   all  True    sig           14       4     10                  3          VG Toys CDs                    4                 10             5
+ MEAN - AC   all  True    sig           15       8      7                  4 VG CDs Movies Google                    6                 10             6
+  AC3 - AC   all  True    sig           14       5      9                  2               VG CDs                    2                  9             2
+   AC - SC     N  True    sig           15      12      3                  3    CDs Movies Google                    4                 10             4
+ AC+P - AC   all  True strict            8       4      4                  1                  CDs                    1                  6             4
+ LAST - AC   all  True strict           13       4      9                  3          VG Toys CDs                    4                  9             5
+ MEAN - AC   all  True strict            5       3      2                  0                    -                    0                  2             0
+  AC3 - AC   all  True strict           11       3      8                  2               VG CDs                    1                  7             3
+   AC - SC     N  True strict           14      12      2                  2           CDs Google                    3                  9             3
+   AC - SC   all False    sig           15      13      2                  2           CDs Google                    3                 10             3
+ AC+P - AC     N False    sig           15       8      7                  4 VG CDs Movies Google                    5                 10             5
+ LAST - AC     N False    sig           15       5     10                  3          VG Toys CDs                    5                 10             5
+ MEAN - AC     N False    sig           14       8      6                  3     VG Movies Google                    5                  9             5
+  AC3 - AC     N False    sig           13       5      8                  3        VG CDs Movies                    3                  9             4
+   AC - SC   all False strict           15      13      2                  2           CDs Google                    3                 10             3
+ AC+P - AC     N False strict           12       7      5                  3    CDs Movies Google                    3                  9             5
+ LAST - AC     N False strict           14       4     10                  3          VG Toys CDs                    4                 10             5
+ MEAN - AC     N False strict            7       4      3                  0                    -                    0                  5             2
+  AC3 - AC     N False strict           12       4      8                  3        VG CDs Movies                    3                  8             4
+[10:41:32] main comparisons together (of 25 dataset-comparison cells and 50 neighbour pairs)
+        datasets_reversed  neighbour_reversals  first_significant  not_repeated
+rule
+sig                    16                   21                 49            22
+strict                  8                    9                 33            15
+
+[10:41:32] Table 3.  variation between targets against the bootstrap error; mean and interval over the 5 datasets (t, 4 df)
+comparison group  main     mean  lo_datasets  hi_datasets  sd_between_targets  se_bootstrap    ratio
+ AC+P - AC   all  True -0.00133     -0.00719      0.00454             0.00487       0.00015 32.50547
+ LAST - AC   all  True  0.00459     -0.00462      0.01380             0.01243       0.00044 28.40104
+ MEAN - AC   all  True -0.00091     -0.00525      0.00342             0.00308       0.00017 18.29575
+  AC3 - AC   all  True  0.00439     -0.00270      0.01149             0.00613       0.00030 20.56848
+   AC - SC     N  True -0.11342     -0.28634      0.05951             0.06293       0.00165 38.21257
+   AC - SC   all False -0.10286     -0.25955      0.05384             0.05416       0.00137 39.39640
+ AC+P - AC     N False -0.00183     -0.01155      0.00790             0.00824       0.00025 33.11708
+ LAST - AC     N False  0.00599     -0.00865      0.02063             0.01546       0.00055 28.31200
+ MEAN - AC     N False -0.00156     -0.00938      0.00627             0.00549       0.00024 23.21269
+  AC3 - AC     N False  0.00488     -0.00424      0.01400             0.00716       0.00036 19.87791
+
+[10:41:32] Table 4.  MSE(AC) - MSE(SC) on newcomers = level part + rest
+dataset stage  target      n    B_SC    B_AC   total  level_part    rest
+ Google blind       0 174853 -0.0812 -0.0541 -0.0165     -0.0037 -0.0128
+ Google blind       1 155836 -0.0260  0.0741  0.0044      0.0048 -0.0005
+ Google blind       2 166099 -0.0742 -0.0185 -0.0101     -0.0052 -0.0050
+ Movies blind       0 517372 -0.0305  0.0656  0.0013      0.0034 -0.0020
+ Movies blind       1 547958 -0.2690 -0.1401 -0.0535     -0.0527 -0.0007
+ Movies blind       2 540137 -0.1627 -0.0205 -0.0287     -0.0261 -0.0027
+    CDs   dev      -2 164705 -0.0112  0.0476  0.0023      0.0021  0.0002
+    CDs   dev      -1 159211 -0.0372 -0.0003 -0.0014     -0.0014 -0.0000
+    CDs   dev       0 157949 -0.0763 -0.0133 -0.0057     -0.0056 -0.0001
+   Toys   dev      -2 614893 -0.4153 -0.0516 -0.1722     -0.1698 -0.0024
+   Toys   dev      -1 598267 -0.4873 -0.1182 -0.2404     -0.2235 -0.0169
+   Toys   dev       0 567919 -0.6500 -0.2135 -0.4024     -0.3769 -0.0255
+     VG   dev      -2 210327 -0.4205 -0.0378 -0.1794     -0.1754 -0.0040
+     VG   dev      -1 211866 -0.5770 -0.1789 -0.3108     -0.3009 -0.0099
+     VG   dev       0 209455 -0.5285 -0.0359 -0.2882     -0.2780 -0.0102
+[10:41:32] rest < 0 in 14 of 15 | total < 0 in 12 of 15 | B_SC < 0 in 15 of 15 | B_AC < 0 in 12 of 15
+
+[10:41:32] Table 5.  level errors of AC over the deployments
+dataset  deployments   sd_S  sd_N_O  sd_N_E  mean_N_O  N_O_positive  sign_changes_S
+     VG            7 0.0859  0.0336  0.0603   -0.0395             1               3
+   Toys            7 0.0815  0.0246  0.0566   -0.0944             0               2
+    CDs            7 0.0444  0.0420  0.0591    0.0129             5               1
+ Movies            9 0.0682  0.0223  0.0456    0.0395             9               6
+ Google            9 0.0255  0.0197  0.0329   -0.0117             4               3
+
+[10:41:32] check against R3 (VG, target 0, newcomers): AC 2.3153 now, 2.3153 then | SC 2.6035 now, 2.6035 then
+[10:41:32] check against R3 (Toys, target 0, newcomers): AC 2.4335 now, 2.4335 then | SC 2.8359 now, 2.8416 then
+[10:41:32] check against R3 (CDs, target 0, newcomers): AC 1.0647 now, 1.0646 then | SC 1.0704 now, 1.0706 then
+[10:41:32] TABLES OK - saved to results\c

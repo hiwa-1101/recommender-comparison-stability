@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for: Significant Today, Reversed Tomorrow"
+authors:
+  - family-names: Hassanzadeh
+    given-names: Hiwa
+    affiliation: "University of Raparin"
+  - family-names: Azizi
+    given-names: Sadoon
+    affiliation: "University of Kurdistan"
+license: MIT

@@ -1,0 +1,9 @@
+numpy>=2.0
+pandas>=2.2
+pyarrow>=15.0
+scipy>=1.13
+scikit-learn>=1.5
+joblib>=1.4
+matplotlib>=3.8
+# GPU steps only; install the CUDA build that fits your system from pytorch.org
+# torch>=2.5

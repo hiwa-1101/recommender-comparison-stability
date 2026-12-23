@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+datasets/
+processed/
+results/*
+!results/printed/
+!results/logs/
+!results/gating/
